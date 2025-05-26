@@ -17,3 +17,39 @@ python3 explore
   -ali1 COL1A1 ALIGNMENT    Sequence alignment file for the COL1A1 helical region
   -ali2 COL1A2 ALIGNMENT    Sequence alignment file for the COL1A2 helical region </pre>
 
+### Peptide Table (-p)
+The peptide table contains peptide sequences from known species. It is used as the reference set to identify one-substitution variants that could serve as potential markers in unknown species. This file must be in TSV format.
+
+### MS Spectra and Error Margin (-s, -e)
+These parameters work together to restrict results to candidate peptides whose computed mass is close to peaks found in the experimental MS spectra.
+
+-s: A TSV file with mass spectrometry peaks.
+
+-e: Mass tolerance allowed when matching predicted peptide masses to observed peaks.
+
+### Substitution Matrices (-mx1, -mx2, -my1, -my2)
+The substitution matrices define the allowable amino acid changes at specific positions in the Gxy pattern of helical regions of collagen:
+
+x position: defined by -mx1 for COL1A1 and -mx2 for COL1A2
+
+y position: defined by -my1 for COL1A1 and -my2 for COL1A2
+These files must be in CSV format and contain substitution scores.
+
+### Deamidation (-d)
+When this option is specified, a mass shift of +0.98402 m/z is added to account for potential deamidation events on candidate peptides.
+
+### Taxonomy ID and File (-Tid, -t)
+These parameters provide taxonomic context.
+
+-Tid: NCBI Taxonomic ID of the target species
+
+-t: A TSV taxonomy file containing mappings between taxonomic IDs and species names.
+
+### Alignments (-ali1, -ali2)
+FASTA files containing multiple sequence alignments of the helical regions of:
+
+COL1A1 (-ali1)
+
+COL1A2 (-ali2)
+These alignments guide the localization of substitution positions and the mapping of evolutionary constraints.
+
