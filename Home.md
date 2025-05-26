@@ -66,5 +66,7 @@ You would like to find out about the marker peptides of a fossil organism: Glypt
 Type the command : 
  <pre> python3 explore.py -s Glyptodon.csv -Tid 2546652 </pre>
 
+By default, the error setting is set to 0.15, deamidation is activated (-d T), substitution score matrices (Collageum_matrix folder), substitution rate files for placental mammals (Gamma_score folder), the metazoan taxonomy (Taxonomy folder) and the peptide table containing seed sequences (Peptide_table folder) are used.
+
 
 
