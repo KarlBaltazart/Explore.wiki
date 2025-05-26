@@ -3,7 +3,7 @@ The Explore module is designed to search for unknown marker peptide sequences in
 
 ## **USAGE**
 <pre>
-explore
+python3 explore
   -p    PEPTIDE TABLE       Peptide table containing known peptide sequences (TSV file)
   -s    MS SPECTRA          MS spectra used to filter peptides according to mass (TSV file)
   -e    ERROR               Error margin tolerance for matching peaks
