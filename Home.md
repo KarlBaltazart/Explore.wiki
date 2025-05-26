@@ -14,8 +14,8 @@ python3 explore
   -d    DEAMIDATION         Applies deamidation (+0.98402 m/z) to candidate peptides
   -Tid  TAXONOMIC ID        Taxonomic identifier of the species with unknown marker peptides
   -t    TAXONOMY FILE       Taxonomy file containing species metadata (TSV file)
-  -ali1 COL1A1 ALIGNMENT    Sequence alignment file for the COL1A1 helical region (Fasta file)
-  -ali2 COL1A2 ALIGNMENT    Sequence alignment file for the COL1A2 helical region (Fasta file) </pre>
+  -G1   COL1A1 ALIGNMENT    Sequence alignment file for the COL1A1 helical region (Fasta file) or gamma file (csv)
+  -G2   COL1A2 ALIGNMENT    Sequence alignment file for the COL1A2 helical region (Fasta file) or gamma file (csv) </pre>
 
 ### Peptide Table (-p)
 The peptide table contains peptide sequences from known species. It is used as the reference set to identify one-substitution variants that could serve as potential markers in unknown species. This file must be in TSV format.
@@ -46,12 +46,12 @@ These parameters provide taxonomic context.
 
 -t: A TSV taxonomy file containing mappings between taxonomic IDs and species names.
 
-### Alignments (-ali1, -ali2)
+### Alignments (-G1, -G2)
 FASTA files containing multiple sequence alignments of the helical regions of:
 
-COL1A1 (-ali1)
+COL1A1 (-G1)
 
-COL1A2 (-ali2)
+COL1A2 (-G2)
 
-These alignments guide the localization of substitution positions and the mapping of evolutionary constraints.
+These alignments are used to create a gamma file showing the substitution rate for each site. By default, a gamma file is supplied (.csv).
 
