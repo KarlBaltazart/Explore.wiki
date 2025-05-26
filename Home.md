@@ -33,6 +33,7 @@ The substitution matrices define the allowable amino acid changes at specific po
 x position: defined by -mx1 for COL1A1 and -mx2 for COL1A2
 
 y position: defined by -my1 for COL1A1 and -my2 for COL1A2
+
 These files must be in CSV format and contain substitution scores.
 
 ### Deamidation (-d)
