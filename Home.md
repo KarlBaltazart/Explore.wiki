@@ -11,7 +11,7 @@ python3 explore
   -mx2  COL1A2 MATRIX X     Substitution matrix used for x positions in the Gxy pattern of the COL1A2 helical region (CSV file)
   -my1  COL1A1 MATRIX Y     Substitution matrix used for y positions in the Gxy pattern of the COL1A1 helical region (CSV file)
   -my2  COL1A2 MATRIX Y     Substitution matrix used for y positions in the Gxy pattern of the COL1A2 helical region (CSV file)
-  -d    DEAMIDATION         Applies deamidation (+0.98402 m/z) to candidate peptides
+  -d    DEAMIDATION         Applies deamidation (+0.98402 m/z) to candidate peptides (T/F)
   -Tid  TAXONOMIC ID        Taxonomic identifier of the species with unknown marker peptides
   -t    TAXONOMY FILE       Taxonomy file containing species metadata (TSV file)
   -G1   COL1A1 ALIGNMENT    Sequence alignment file for the COL1A1 helical region (Fasta file) or gamma file (CSV file)
@@ -63,7 +63,7 @@ You would like to find out about the marker peptides of a fossil organism: Glypt
 
 - Glyptodon's taxid (listed in the taxonomy file) 
 
-type the command : 
+Type the command : 
  <pre> python3 explore.py -s Glyptodon.csv -Tid 2546652 </pre>
 
 
