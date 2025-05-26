@@ -86,7 +86,7 @@ This file lists peptides from the unknown taxon that correspond to peptides from
 
 2. Neighbour file
 
-Marker peptides that have not been written to the match file are subject to a neighbourhood search. The best candidates are written to the neighbour file
+Marker peptides that have not been written to the match file are subject to a neighbourhood search. The best candidates are written to the neighbour file.
 
 | PTM | Code           | Generated_sequence                           | Seed_sequence                             | Seed_taxa             | Mass             | m/z        | I          | Gx_p_count | Gy_p_count | number_sub_x | number_sub_y | Position | Score de substitution | I_stand | abs_SiteLik       | Etat de la prediction |
 |-----|----------------|-----------------------------------------------|--------------------------------------------|------------------------|------------------|------------|------------|-------------|-------------|---------------|---------------|----------|------------------------|---------|--------------------|------------------------|
@@ -97,7 +97,10 @@ Marker peptides that have not been written to the match file are subject to a ne
 | 1O  | COL1A2-978/A   | TGHPGAVGPAGVR                                | TGHPGAVGPAGIR                              | Dasypus novemcinctus  | 1191.62289547631 | 1191.640556| 1035.804018| 1           | 1           | 1             | 0             | 989      | 5.0                    | 100.0   | 38.2084958177048   | Très bon candidat      |
 | 1O  | COL1A2-978/A   | SGHPGAVGPAGIR                                | TGHPGAVGPAGIR                              | Dasypus novemcinctus  | 1191.62289547631 | 1191.640556| 1035.804018| 1           | 1           | 0             | 1             | 978      | 4.0                    | 100.0   | 56.9218971852148   | Très bon candidat      |
 
+
 3. Neighbour supplementaries file
+
+An additional file of lower quality candidate peptides is issued as a supplementary analysis. These peptides have a low probability of being the correct sequence but are still provided to give the user an overview of the results produced by the programme.
 
 
 
