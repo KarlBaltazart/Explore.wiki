@@ -82,7 +82,21 @@ If the program executes without error, you should obtain three output files: a m
 | 4O    | COL1A2-757/G   | GPSGEPGTAGPPGTAGPQGLLGAPGILGLPGSR     | 2957.496306 | 2957.388292 | 155.538608  | 3          | 4          | Dasypus novemcinctus | Species | COL1A2 | 847    | 879 |
 | 4O1D  | COL1A2-757/G   | GPSGEPGTAGPPGTAGPQGLLGAPGILGLPGSR     | 2958.480326 | 2958.384578 | 624.179676  | 3          | 4          | Dasypus novemcinctus | Species | COL1A2 | 847    | 879 |
 
+This file lists peptides from the unknown taxon that correspond to peptides from the known taxon. Seed taxa (here, Dasypus novemctincus) are determined using the Taxid and correspond to the species taxonomically closest to the unknown taxon. 
+
 2. Neighbour file
+
+Marker peptides that have not been written to the match file are subject to a neighbourhood search. The best candidates are written to the neighbour file
+
+| PTM | Code           | Generated_sequence                           | Seed_sequence                             | Seed_taxa             | Mass             | m/z        | I          | Gx_p_count | Gy_p_count | number_sub_x | number_sub_y | Position | Score de substitution | I_stand | abs_SiteLik       | Etat de la prediction |
+|-----|----------------|-----------------------------------------------|--------------------------------------------|------------------------|------------------|------------|------------|-------------|-------------|---------------|---------------|----------|------------------------|---------|--------------------|------------------------|
+| 1O  | COL1A1-586/F   | GLTGPIGPPGPAGAAGDKGETGPSGPAGPTGAR            | GLTGPIGPPGPAGAPGDKGETGPSGPAGPTGAR          | Dasypus novemcinctus  | 2841.4125748554  | 2841.31483 | 920.047978 | 6           | 1           | 0             | 1             | 600      | 0.0                    | 100.0   | 26.8160039748885   | Très bon candidat      |
+| 2O  | COL1A1-586/F   | GLTGPIGPPGPAGAAGDKGETGPSGPAGPTGAR            | GLTGPIGPPGPAGAPGDKGETGPSGPAGPTGAR          | Dasypus novemcinctus  | 2857.4074898554  | 2857.318401| 85.407048  | 6           | 1           | 0             | 1             | 600      | 0.0                    | 9.282890679859742 | 26.8160039748885 | Très bon candidat      |
+| 1O  | COL1A2-502/C   | GPPGESGAAGPVGPIGSR                           | GPPGESGAAGPVGSIGSR                         | Dasypus novemcinctus  | 1578.78706024894 | 1578.823112| 3887.785162| 3           | 1           | 1             | 0             | 515      | 1.0                    | 100.0   | 42.1034350663624   | Très bon candidat      |
+| 3O  | COL1A2-793/D   | GLPGVAGAGGEPGPLGISGPPGAR                     | GLPGVAGAVGEPGPLGISGPPGAR                   | Dasypus novemcinctus  | 2089.0672585942  | 2089.054455| 3583.085253| 2           | 3           | 0             | 1             | 801      | 1.0                    | 100.0   | 44.8130953835638   | Très bon candidat      |
+| 1O  | COL1A2-978/A   | TGHPGAVGPAGVR                                | TGHPGAVGPAGIR                              | Dasypus novemcinctus  | 1191.62289547631 | 1191.640556| 1035.804018| 1           | 1           | 1             | 0             | 989      | 5.0                    | 100.0   | 38.2084958177048   | Très bon candidat      |
+| 1O  | COL1A2-978/A   | SGHPGAVGPAGIR                                | TGHPGAVGPAGIR                              | Dasypus novemcinctus  | 1191.62289547631 | 1191.640556| 1035.804018| 1           | 1           | 0             | 1             | 978      | 4.0                    | 100.0   | 56.9218971852148   | Très bon candidat      |
+
 3. Neighbour supplementaries file
 
 
