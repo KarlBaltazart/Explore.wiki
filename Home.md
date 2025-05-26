@@ -59,8 +59,9 @@ These alignments are used to create a gamma file showing the substitution rate f
 
 You would like to find out about the marker peptides of a fossil organism: Glyptodon, a giant armadillo that became extinct at the end of the Pleistocene. You have : 
 
-A mass spectrum of Glyptodon (Glyptodon.csv)
-Glyptodon's taxid (listed in the taxonomy file) 
+- A mass spectrum of Glyptodon (Glyptodon.csv)
+
+- Glyptodon's taxid (listed in the taxonomy file) 
 
 type the command : 
  <pre> python3 explore.py -s Glyptodon.csv -Tid 2546652 </pre>
