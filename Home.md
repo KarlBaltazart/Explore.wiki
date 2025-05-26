@@ -51,5 +51,6 @@ FASTA files containing multiple sequence alignments of the helical regions of:
 COL1A1 (-ali1)
 
 COL1A2 (-ali2)
+
 These alignments guide the localization of substitution positions and the mapping of evolutionary constraints.
 
