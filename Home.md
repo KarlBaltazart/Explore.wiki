@@ -14,8 +14,8 @@ python3 explore
   -d    DEAMIDATION         Applies deamidation (+0.98402 m/z) to candidate peptides
   -Tid  TAXONOMIC ID        Taxonomic identifier of the species with unknown marker peptides
   -t    TAXONOMY FILE       Taxonomy file containing species metadata (TSV file)
-  -ali1 COL1A1 ALIGNMENT    Sequence alignment file for the COL1A1 helical region
-  -ali2 COL1A2 ALIGNMENT    Sequence alignment file for the COL1A2 helical region </pre>
+  -ali1 COL1A1 ALIGNMENT    Sequence alignment file for the COL1A1 helical region (Fasta file)
+  -ali2 COL1A2 ALIGNMENT    Sequence alignment file for the COL1A2 helical region (Fasta file) </pre>
 
 ### Peptide Table (-p)
 The peptide table contains peptide sequences from known species. It is used as the reference set to identify one-substitution variants that could serve as potential markers in unknown species. This file must be in TSV format.
