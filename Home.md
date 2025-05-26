@@ -57,6 +57,7 @@ These alignments are used to create a gamma file showing the substitution rate f
 
 ## Example
 
+### Context
 You would like to find out about the marker peptides of a fossil organism: Glyptodon, a giant armadillo that became extinct at the end of the Pleistocene. You have : 
 
 - A mass spectrum of Glyptodon (Glyptodon.csv)
@@ -66,7 +67,24 @@ You would like to find out about the marker peptides of a fossil organism: Glypt
 Type the command : 
  <pre> python3 explore.py -s Glyptodon.csv -Tid 2546652 </pre>
 
-By default, the error setting is set to 0.15, deamidation is activated (-d T), substitution score matrices (Collageum_matrix folder), substitution rate files for placental mammals (Gamma_score folder), the metazoan taxonomy (Taxonomy folder) and the peptide table containing seed sequences (Peptide_table folder) are used.
+By default, the error setting is set to 0.15, deamidation is activated (-d T), substitution score matrices (Collageum_matrix folder), substitution rate files for placental mammals (Gamma_score folder), the metazoan taxonomy (Taxonomy folder) and the peptide table containing seed sequences (Peptide_table folder) are used. 
+
+If the program executes without error, you should obtain three output files: a match file (Glyptodon_match.tsv) , a neighbour file (Glyptodon_neighbour.tsv) and an additional neighbour file (Glyptodon_neighbourf_supp.tsv).
+
+### Results
+1. Match file
+
+| PTM   | Code           | Sequence                              | Mass        | m/z         | I           | Gx_p_count | Gy_p_count | Taxon name           | Rank    | Gene   | Begin | End |
+|-------|----------------|----------------------------------------|-------------|-------------|-------------|------------|------------|-----------------------|---------|--------|--------|-----|
+| 1O    | COL1A1-508/P1  | GVQGPPGPAGPR                          | 1105.574883 | 1105.583912 | 4248.449907 | 3          | 1          | Dasypus novemcinctus | Species | COL1A1 | 679    | 690 |
+| 1O1D  | COL1A1-508/P1  | GVQGPPGPAGPR                          | 1106.558903 | 1106.578786 | 4183.950115 | 3          | 1          | Dasypus novemcinctus | Species | COL1A1 | 679    | 690 |
+| 1O    | COL1A2-484/B   | GLHGEFGLPGPAGPR                       | 1477.754638 | 1477.777250 | 6263.602059 | 2          | 1          | Dasypus novemcinctus | Species | COL1A2 | 574    | 588 |
+| 4O    | COL1A2-757/G   | GPSGEPGTAGPPGTAGPQGLLGAPGILGLPGSR     | 2957.496306 | 2957.388292 | 155.538608  | 3          | 4          | Dasypus novemcinctus | Species | COL1A2 | 847    | 879 |
+| 4O1D  | COL1A2-757/G   | GPSGEPGTAGPPGTAGPQGLLGAPGILGLPGSR     | 2958.480326 | 2958.384578 | 624.179676  | 3          | 4          | Dasypus novemcinctus | Species | COL1A2 | 847    | 879 |
+
+2. Neighbour file
+3. Neighbour supplementaries file
+
 
 
 
