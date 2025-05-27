@@ -27,7 +27,7 @@ When this option is specified, a mass shift of +0.98402 m/z is added to account 
 
 These parameter provide taxonomic context permiting research.
 
-
+### Advanced parameters 
 <pre>
 python3 explore
   -p    PEPTIDE TABLE       Peptide table containing known peptide sequences (TSV file)
