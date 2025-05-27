@@ -2,7 +2,7 @@
 The Explore module is designed to search for unknown marker peptide sequences in species for which mass spectra information is available. This module generates marker peptide candidates by computing sequences that differ by one substitution from known peptide sequences, and suggests to the user a set of possible candidate peptides.
 
 ## **USAGE**
-### Defaults parameters : mammals
+### 1) Defaults parameters : mammals
 <pre>
 python3 explore --mammals
   -s    MS SPECTRA          MS spectra used to filter peptides according to mass (TSV file)
@@ -27,7 +27,7 @@ When this option is specified, a mass shift of +0.98402 m/z is added to account 
 
 These parameter provide taxonomic context permiting research.
 
-### Advanced parameters 
+### 2) Advanced parameters 
 <pre>
 python3 explore
   -p    PEPTIDE TABLE       Peptide table containing known peptide sequences (TSV file)
