@@ -2,6 +2,7 @@
 The Explore module is designed to search for unknown marker peptide sequences in species for which mass spectra information is available. This module generates marker peptide candidates by computing sequences that differ by one substitution from known peptide sequences, and suggests to the user a set of possible candidate peptides.
 
 ## **USAGE**
+### Defaults parameters : mammals
 <pre>
 python3 explore --mammals
   -s    MS SPECTRA          MS spectra used to filter peptides according to mass (TSV file)
@@ -10,17 +11,17 @@ python3 explore --mammals
   -Tid  TAXONOMIC ID        Taxonomic identifier of the species with unknown marker peptides
   </pre>
 
-### MS Spectra and Error Margin (-s, -e)
+**MS Spectra and Error Margin (-s, -e)**
 These parameters work together to restrict results to candidate peptides whose computed mass is close to peaks found in the experimental MS spectra.
 
 -s: A TSV file with mass spectrometry peaks.
 
 -e: Mass tolerance allowed when matching predicted peptide masses to observed peaks.
 
-### Deamidation (-d)
+**Deamidation (-d)**
 When this option is specified, a mass shift of +0.98402 m/z is added to account for potential deamidation events on candidate peptides.
 
-### Taxonomy ID and File (-Tid)
+**Taxonomy ID and File (-Tid)**
 These parameter provide taxonomic context permiting research.
 
 
@@ -35,34 +36,34 @@ python3 explore
   -G1   COL1A1 ALIGNMENT    Sequence alignment file for the COL1A1 helical region (Fasta file)
   -G2   COL1A2 ALIGNMENT    Sequence alignment file for the COL1A2 helical region (Fasta file)  </pre>
 
-### Peptide Table (-p)
+**Peptide Table (-p)**
 The peptide table contains peptide sequences from known species. It is used as the reference set to identify one-substitution variants that could serve as potential markers in unknown species. This file must be in TSV format.
 
-### MS Spectra and Error Margin (-s, -e)
+**MS Spectra and Error Margin (-s, -e)**
 These parameters work together to restrict results to candidate peptides whose computed mass is close to peaks found in the experimental MS spectra.
 
 -s: A TSV file with mass spectrometry peaks.
 
 -e: Mass tolerance allowed when matching predicted peptide masses to observed peaks.
 
-### Deamidation (-d)
+**Deamidation (-d)**
 When this option is specified, a mass shift of +0.98402 m/z is added to account for potential deamidation events on candidate peptides.
 
-### Taxonomy ID and File (-Tid, -t)
+**Taxonomy ID and File (-Tid, -t)**
 These parameters provide taxonomic context.
 
 -Tid: NCBI Taxonomic ID of the target species
 
 -t: A TSV taxonomy file containing mappings between taxonomic IDs and species names.
 
-### Alignments (-G1, -G2)
+**Alignments (-G1, -G2)**
 FASTA files containing multiple sequence alignments of the helical regions of:
 
 COL1A1 (-G1)
 
 COL1A2 (-G2)
 
-These alignments are used to create a gamma file showing the substitution rate for each site. By default, a gamma file is supplied (.csv).
+These alignments are used to create a gamma file and subsitution matrix showing the substitution rate and score for each site.
 
 ## Example
 
