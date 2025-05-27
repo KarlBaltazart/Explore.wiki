@@ -12,6 +12,7 @@ python3 explore --mammals
   </pre>
 
 **MS Spectra and Error Margin (-s, -e)**
+
 These parameters work together to restrict results to candidate peptides whose computed mass is close to peaks found in the experimental MS spectra.
 
 -s: A TSV file with mass spectrometry peaks.
@@ -19,9 +20,11 @@ These parameters work together to restrict results to candidate peptides whose c
 -e: Mass tolerance allowed when matching predicted peptide masses to observed peaks.
 
 **Deamidation (-d)**
+
 When this option is specified, a mass shift of +0.98402 m/z is added to account for potential deamidation events on candidate peptides.
 
 **Taxonomy ID and File (-Tid)**
+
 These parameter provide taxonomic context permiting research.
 
 
@@ -37,9 +40,11 @@ python3 explore
   -G2   COL1A2 ALIGNMENT    Sequence alignment file for the COL1A2 helical region (Fasta file)  </pre>
 
 **Peptide Table (-p)**
+
 The peptide table contains peptide sequences from known species. It is used as the reference set to identify one-substitution variants that could serve as potential markers in unknown species. This file must be in TSV format.
 
 **MS Spectra and Error Margin (-s, -e)**
+
 These parameters work together to restrict results to candidate peptides whose computed mass is close to peaks found in the experimental MS spectra.
 
 -s: A TSV file with mass spectrometry peaks.
@@ -47,6 +52,7 @@ These parameters work together to restrict results to candidate peptides whose c
 -e: Mass tolerance allowed when matching predicted peptide masses to observed peaks.
 
 **Deamidation (-d)**
+
 When this option is specified, a mass shift of +0.98402 m/z is added to account for potential deamidation events on candidate peptides.
 
 **Taxonomy ID and File (-Tid, -t)**
@@ -57,6 +63,7 @@ These parameters provide taxonomic context.
 -t: A TSV taxonomy file containing mappings between taxonomic IDs and species names.
 
 **Alignments (-G1, -G2)**
+
 FASTA files containing multiple sequence alignments of the helical regions of:
 
 COL1A1 (-G1)
