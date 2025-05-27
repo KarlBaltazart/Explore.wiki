@@ -71,7 +71,7 @@ COL1A1 (-G1)
 
 COL1A2 (-G2)
 
-These alignments are used to create a gamma file and subsitution matrix showing the substitution rate and score for each site.
+These alignments are used to create a gamma file and subsitution matrix showing the substitution rate and score for each site. 
 
 ## Example
 
