@@ -56,6 +56,7 @@ These parameters work together to restrict results to candidate peptides whose c
 When this option is specified, a mass shift of +0.98402 m/z is added to account for potential deamidation events on candidate peptides.
 
 **Taxonomy ID and File (-Tid, -t)**
+
 These parameters provide taxonomic context.
 
 -Tid: NCBI Taxonomic ID of the target species
