@@ -3,6 +3,28 @@ The Explore module is designed to search for unknown marker peptide sequences in
 
 ## **USAGE**
 <pre>
+python3 explore --mammals
+  -s    MS SPECTRA          MS spectra used to filter peptides according to mass (TSV file)
+  -e    ERROR               Error margin tolerance for matching peaks
+  -d    DEAMIDATION         Applies deamidation (+0.98402 m/z) to candidate peptides (T/F)
+  -Tid  TAXONOMIC ID        Taxonomic identifier of the species with unknown marker peptides
+  </pre>
+
+### MS Spectra and Error Margin (-s, -e)
+These parameters work together to restrict results to candidate peptides whose computed mass is close to peaks found in the experimental MS spectra.
+
+-s: A TSV file with mass spectrometry peaks.
+
+-e: Mass tolerance allowed when matching predicted peptide masses to observed peaks.
+
+### Deamidation (-d)
+When this option is specified, a mass shift of +0.98402 m/z is added to account for potential deamidation events on candidate peptides.
+
+### Taxonomy ID and File (-Tid)
+These parameter provide taxonomic context permiting research.
+
+
+<pre>
 python3 explore
   -p    PEPTIDE TABLE       Peptide table containing known peptide sequences (TSV file)
   -s    MS SPECTRA          MS spectra used to filter peptides according to mass (TSV file)
