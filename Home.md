@@ -94,8 +94,6 @@ If the program executes without error, you should obtain two ouput file : Glypto
 
 ### Results
 
-### 🧬 Peptides détectés chez *Glyptodon* par spectrométrie de masse
-
 | Taxon name | Taxon ID | Rank  | Sequence                          | Mass   | PTM  | Marker        | Comment                                                                                                      | Status | Quality |
 |------------|----------|-------|----------------------------------|--------|------|----------------|--------------------------------------------------------------------------------------------------------------|--------|---------|
 | Glyptodon  | 2546652  | genus | GVQGPPGPAGPR                     | 1105.57| 1H   | COL1A1-508/P1  | peak (1105.583912, 4248.449907) match with *Dasypus novemcinctus*, sequence GVQGPPGPAGPR                     | MS     | 2       |
