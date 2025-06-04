@@ -9,6 +9,7 @@ python3 explore --mammals
   -e    ERROR               Error margin tolerance for matching peaks
   -d    DEAMIDATION         Applies deamidation (+0.98402 m/z) to candidate peptides (T/F)
   -Tid  TAXONOMIC ID        Taxonomic identifier of the species with unknown marker peptides
+  -o    OUTPUT              Output file
   </pre>
 
 **MS Spectra and Error Margin (-s, -e)**
@@ -37,7 +38,9 @@ python3 explore
   -Tid  TAXONOMIC ID        Taxonomic identifier of the species with unknown marker peptides
   -t    TAXONOMY FILE       Taxonomy file containing species metadata (TSV file)
   -G1   COL1A1 ALIGNMENT    Sequence alignment file for the COL1A1 helical region (Fasta file)
-  -G2   COL1A2 ALIGNMENT    Sequence alignment file for the COL1A2 helical region (Fasta file)  </pre>
+  -G2   COL1A2 ALIGNMENT    Sequence alignment file for the COL1A2 helical region (Fasta file)
+  -o    OUTPUT              Output file
+  </pre>
 
 **Peptide Table (-p)**
 
