@@ -94,6 +94,17 @@ If the program executes without error, you should obtain two ouput file : Glypto
 
 ### Results
 
+### 🧬 Peptides détectés chez *Glyptodon* par spectrométrie de masse
+
+| Taxon name | Taxon ID | Rank  | Sequence                          | Mass   | PTM  | Marker        | Comment                                                                                                      | Status | Quality |
+|------------|----------|-------|----------------------------------|--------|------|----------------|--------------------------------------------------------------------------------------------------------------|--------|---------|
+| Glyptodon  | 2546652  | genus | GVQGPPGPAGPR                     | 1105.57| 1H   | COL1A1-508/P1  | peak (1105.583912, 4248.449907) match with *Dasypus novemcinctus*, sequence GVQGPPGPAGPR                     | MS     | 2       |
+| Glyptodon  | 2546652  | genus | GVQGPPGPAGPR                     | 1106.56| 1H1D | COL1A1-508/P1  | peak (1106.578786, 4183.950115) match with *Dasypus novemcinctus*, sequence GVQGPPGPAGPR                     | MS     | 2       |
+| Glyptodon  | 2546652  | genus | GLHGEFGLPGPAGPR                  | 1477.75| 1H   | COL1A2-484/B   | peak (1477.77725, 6263.602059) match with *Dasypus novemcinctus*, sequence GLHGEFGLPGPAGPR                   | MS     | 2       |
+| Glyptodon  | 2546652  | genus | GPSGEPGTAGPPGTAGPQGLLGAPGILGLPGSR| 2957.5 | 4H   | COL1A2-757/G   | peak (2957.388292, 155.538608) match with *Dasypus novemcinctus*, sequence GPSGEPGTAGPPGTAGPQGLLGAPGILGLPGSR | MS     | 2       |
+| Glyptodon  | 2546652  | genus | GLTGPIGPPGPAGAAGDKGETGPSGPAGPTGAR| 2841.41| 1H   | COL1A1-586/F   | peak (2841.31483, 920.047978) - deduced from *D. novemcinctus*, sequence GLTGPIGPPGPAGAPGDKGETGPSGPAGPTGAR   | MS     | 1       |
+
+
 
 
 </body>
