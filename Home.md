@@ -28,6 +28,8 @@ When this option is specified, a mass shift of +0.98402 m/z is added to account 
 
 These parameter provide taxonomic context permiting research.
 
+**Output file (-o)**
+
 ### 2) Advanced parameters 
 <pre>
 python3 explore
@@ -75,6 +77,9 @@ COL1A1 (-G1)
 COL1A2 (-G2)
 
 These alignments are used to create a gamma file and subsitution matrix showing the substitution rate and score for each site. 
+
+**Output file (-o)**
+
 
 ## Example
 
